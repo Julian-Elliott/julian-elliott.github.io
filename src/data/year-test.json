@@ -1,0 +1,102 @@
+{
+ "from": "2025-12-19",
+ "to": "2026-12-18",
+ "ratio": {
+  "days": 365,
+  "evening_worse": 326,
+  "six_times": 31,
+  "morning": 211,
+  "evening": 316,
+  "of_averages": 1.5,
+  "typical": 1.4
+ },
+ "the_day": {
+  "weekday": "Tuesday",
+  "ratio": 6.4,
+  "rank": 25
+ },
+ "gas_at_the_peak": {
+  "days": 365,
+  "gas_leads": 358,
+  "peak_in_window": 86
+ },
+ "gas_in_the_evening": {
+  "days": 365,
+  "gas_leads": 335,
+  "mean_share": 80
+ },
+ "months": [
+  {
+   "month": "01",
+   "days": 31,
+   "evening_worse": 21,
+   "typical": 1.07
+  },
+  {
+   "month": "02",
+   "days": 28,
+   "evening_worse": 21,
+   "typical": 1.06
+  },
+  {
+   "month": "03",
+   "days": 31,
+   "evening_worse": 29,
+   "typical": 1.36
+  },
+  {
+   "month": "04",
+   "days": 30,
+   "evening_worse": 26,
+   "typical": 3.68
+  },
+  {
+   "month": "05",
+   "days": 31,
+   "evening_worse": 31,
+   "typical": 2.12
+  },
+  {
+   "month": "06",
+   "days": 30,
+   "evening_worse": 30,
+   "typical": 1.53
+  },
+  {
+   "month": "07",
+   "days": 31,
+   "evening_worse": 31,
+   "typical": 1.93
+  },
+  {
+   "month": "08",
+   "days": 31,
+   "evening_worse": 31,
+   "typical": 2.91
+  },
+  {
+   "month": "09",
+   "days": 30,
+   "evening_worse": 30,
+   "typical": 2.37
+  },
+  {
+   "month": "10",
+   "days": 31,
+   "evening_worse": 30,
+   "typical": 1.59
+  },
+  {
+   "month": "11",
+   "days": 30,
+   "evening_worse": 24,
+   "typical": 1.05
+  },
+  {
+   "month": "12",
+   "days": 31,
+   "evening_worse": 22,
+   "typical": 1.05
+  }
+ ]
+}
