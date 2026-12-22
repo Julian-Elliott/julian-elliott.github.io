@@ -56,7 +56,7 @@
     if (!inc.notes) b.classList.add('no-notes');
     if (!inc.ledger) b.classList.add('no-ledger');
     document.dispatchEvent(new CustomEvent('fig1:set', { detail: { mode: p.mode, region: p.region } }));
-    const sheets = ['contents', 's2', 's3', 'about'].filter((k) => (inc as any)[k]).length;
+    const sheets = ['contents', 's2', 's3', 'ledger', 'about'].filter((k) => (inc as any)[k]).length; // sheet 05 is the ledger
     summary.textContent = `This copy · ${p.label} · ${sheets} sheet${sheets === 1 ? '' : 's'} · ${inc.prose ? 'prose on' : 'figures only'} · notes ${inc.notes ? 'on' : 'off'} · ledger ${inc.ledger ? 'on' : 'off'}`;
     const href = `${location.origin}${location.pathname}#q=${q}`;
     link.textContent = href;

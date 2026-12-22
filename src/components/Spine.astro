@@ -21,6 +21,7 @@ days.forEach((d, i) => {
   const m = d.d.slice(0, 7);
   if (m !== last) { last = m; months.push({ label: fmtMonth(d.d) + (m.endsWith('-01') ? ' ' + m.slice(2, 4) : ''), top: i * barH - 5 }); }
 });
+if (months.length > 1 && months[1].top - months[0].top < 14) months.shift(); // too few days of the first month to label
 const b0 = bracket ? idx(bracket.from) : -1;
 const b1 = bracket ? idx(bracket.to) : -1;
 const placedPins = pins.filter((p) => idx(p.date) >= 0).map((p) => ({ ...p, top: idx(p.date) * barH - 11 }));
