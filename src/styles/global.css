@@ -169,7 +169,7 @@ body.hide-contents #sheet-01,body.hide-s2 #sheet-02,body.hide-s3 #sheet-03,body.
   .career{grid-template-columns:1fr;gap:4px}
 }
 @media (max-width:600px){
-  .retracted thead{display:none}
+  .retracted thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)} /* still read aloud */
   .retracted tr{display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:12px 0;border-bottom:1px solid var(--rule-2)}
   .retracted td{border:0;padding:0}
   .retracted td:nth-child(2),.retracted td:nth-child(3){grid-column:1/-1}

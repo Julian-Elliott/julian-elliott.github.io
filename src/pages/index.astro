@@ -136,7 +136,7 @@ median of the {ratio.days} daily ratios = {ratio.typical}</span><a href="https:/
             <div class="chart">
               <div class="axis y" style="height: 150px"><span>4×</span><span>3×</span><span>2×</span><span>1×</span></div>
               <div class="plot">
-                <div class="bars months" style="height: 150px">
+                <div class="bars months" style="height: 150px" role="img" aria-label={`Typical day's evening peak as a multiple of late morning. ${year.months.map((m) => `${monthName(m.month)} ${m.typical}`).join(', ')}.`}>
                   {year.months.map((m) => <div class="bar" style={`height:${(((m.typical - 1) / (MONTH_MAX - 1)) * 100).toFixed(1)}%;background:var(--accent)`} title={`${monthName(m.month)}: ${m.typical} times on a typical day; evening dirtier on ${m.evening_worse} of ${m.days} days`}></div>)}
                   <span class="mono callout" style={`left:${(year.months.indexOf(steepest) + 1) / 12 * 100 + 1}%;top:${(1 - (steepest.typical - 1) / (MONTH_MAX - 1)) * 100}%`}>{steepest.typical}× · {monthName(steepest.month)}</span>
                 </div>
@@ -240,7 +240,7 @@ median of the {ratio.days} daily ratios = {ratio.typical}</span><a href="https:/
             <tbody>
               <tr><td class="n">22 Dec 2026</td><td>Late morning beats the evening peak by 6× in South Wales</td><td>A year of days. It managed 6× on {ratio.six_times} of {ratio.days}; a typical day is {ratio.typical}×.</td><td class="n"><a href="#a-year">Sheet 02</a></td></tr>
               <tr><td class="n">22 Dec 2026</td><td>Shifting a load from the evening peak to late morning cuts its emissions 6×</td><td>The claim above it fell.</td><td class="n"><a href="#a-year">Sheet 02</a></td></tr>
-              <tr><td class="n">22 Dec 2026</td><td>My grid project fills gaps in the data with 91.9% accuracy</td><td>Hiding values I knew and filling them in. They came out 24% wrong on average. The 91.9% had compared two averages.</td><td class="n"><a href="https://github.com/Julian-Elliott/grid-carbon-analysis/blob/main/scripts/check_imputation.py">Code</a></td></tr>
+              <tr><td class="n">22 Dec 2026</td><td>My grid project fills gaps in the data with 91.9% accuracy</td><td>Hiding values I knew and filling them in. The average miss was 38 g/kWh, a quarter of the average true value. The 91.9% had compared two averages.</td><td class="n"><a href="https://github.com/Julian-Elliott/grid-carbon-analysis/blob/main/scripts/check_imputation.py">Code</a></td></tr>
               <tr><td class="n">22 Dec 2026</td><td>29 September 2026 was a Monday</td><td>A calendar.</td><td class="n"><a href="#sheet-02">Sheet 02</a></td></tr>
               <tr><td class="n">22 Dec 2026</td><td>NESO forecasts seventeen distribution regions</td><td>Counting them. Fourteen, then England, Scotland, Wales and GB.</td><td class="n"><a href="https://databased.business/datasheets/ds-001/">DS-001</a></td></tr>
               <tr><td class="n">22 Dec 2026</td><td>DS-001’s checks are on its datasheet</td><td>Looking for them. They are now.</td><td class="n"><a href="https://databased.business/datasheets/ds-001/#checks">DS-001</a></td></tr>
